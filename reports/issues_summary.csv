@@ -1,0 +1,17 @@
+check_name,records
+missing_reading,80
+misread,75
+tariff_miscalculation,70
+duplicate_payment,69
+bill_units_mismatch,64
+orphan_payment,60
+high_usage,60
+duplicate_bill,60
+missing_bill,50
+balance_mismatch,49
+duplicate_customer,46
+payment_for_missing_bill,43
+future_payment,40
+missing_postcode,30
+invalid_postcode,30
+orphan_meter,20

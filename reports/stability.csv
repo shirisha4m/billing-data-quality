@@ -1,0 +1,16 @@
+check,planted,flagged,correct,precision_pct,recall_pct,lowest_precision_pct,lowest_recall_pct
+missing_postcode,150,150,150,100.0,100.0,100.0,100.0
+invalid_postcode,150,150,150,100.0,100.0,100.0,100.0
+duplicate_customer,250,199,198,99.5,79.2,97.4,76.0
+orphan_meter,100,100,100,100.0,100.0,100.0,100.0
+missing_reading,400,399,399,100.0,99.8,100.0,98.8
+misread,400,372,372,100.0,93.0,100.0,90.0
+tariff_miscalculation,350,349,349,100.0,99.7,100.0,98.6
+bill_units_mismatch,300,322,294,91.3,98.0,88.1,93.3
+duplicate_bill,300,300,300,100.0,100.0,100.0,100.0
+missing_bill,250,250,250,100.0,100.0,100.0,100.0
+duplicate_payment,350,341,340,99.7,97.1,98.6,95.7
+orphan_payment,300,287,287,100.0,95.7,100.0,93.3
+future_payment,200,200,200,100.0,100.0,100.0,100.0
+balance_mismatch,250,250,235,94.0,94.0,88.7,92.0
+high_usage,325,343,321,93.6,98.8,90.7,95.8

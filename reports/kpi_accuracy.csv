@@ -1,0 +1,5 @@
+kpi,raw,cleaned,true,raw_error,cleaned_error
+total_billed,692816.68,687153.17,686994.64,5822.04,158.53
+cash_collected,566865.07,564571.55,565490.55,1374.52,-919.0
+overdue_arrears,84131.7,78578.1,74963.54,9168.16,3614.56
+collection_rate_pct,86.97,87.72,88.3,-1.33,-0.58

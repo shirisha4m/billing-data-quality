@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+# Rebuilt by: python -m billing_dq run
+/data/
